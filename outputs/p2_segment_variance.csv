@@ -1,0 +1,7 @@
+segment,base_usd_m,Volume (USD m),Volume (% of base),Rate and FX (USD m),Rate and FX (% of base),Timing and accruals (USD m),Timing and accruals (% of base),Reserve and estimates (USD m),Reserve and estimates (% of base),Unexplained (USD m),Unexplained (% of base),net_change_usd_m,gross_movement_usd_m,net_change_pct,gross_movement_pct,unexplained_breaches_0.5pct_materiality
+Cardmember receivables,4200.0,159.6,3.8,-29.4,-0.7,46.2,1.1,-79.8,-1.9,14.7,0.35,111.3,329.7,2.65,7.85,False
+Merchant payables,1800.0,46.8,2.6,7.2,0.4,-50.4,-2.8,0.0,0.0,-3.96,-0.22,-0.36,108.36,-0.02,6.02,False
+Loans and advances,2600.0,114.4,4.4,-13.0,-0.5,15.6,0.6,-70.2,-2.7,12.48,0.48,59.28,225.68,2.28,8.68,False
+Deposits,3100.0,58.9,1.9,27.9,0.9,-12.4,-0.4,0.0,0.0,-9.61,-0.31,64.79,108.81,2.09,3.51,False
+Borrowings,2400.0,19.2,0.8,-38.4,-1.6,7.2,0.3,0.0,0.0,4.32,0.18,-7.68,69.12,-0.32,2.88,False
+Other assets,900.0,10.8,1.2,18.9,2.1,-30.6,-3.4,7.2,0.8,-4.95,-0.55,1.35,72.45,0.15,8.05,True

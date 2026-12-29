@@ -1,0 +1,27 @@
+{
+  "simulated_base_usd_m": 15000.0,
+  "net_change_usd_m": 228.68,
+  "gross_movement_usd_m": 914.12,
+  "net_change_pct_of_base": 1.52,
+  "gross_movement_pct_of_base": 6.09,
+  "driver_gross_usd_m": {
+    "Volume": 409.7,
+    "Rate and FX": 134.8,
+    "Timing and accruals": 162.4,
+    "Reserve and estimates": 157.2,
+    "Unexplained": 50.02
+  },
+  "driver_gross_share_pct": {
+    "Volume": 44.82,
+    "Rate and FX": 14.75,
+    "Timing and accruals": 17.77,
+    "Reserve and estimates": 17.2,
+    "Unexplained": 5.47
+  },
+  "unexplained_gross_share_pct": 5.47,
+  "segments_breaching_unexplained_materiality": [
+    "Other assets"
+  ],
+  "merchant_payables_net_pct": -0.02,
+  "merchant_payables_gross_pct": 6.02
+}
